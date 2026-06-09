@@ -1,0 +1,10 @@
+{
+  "step": 30,
+  "type": "TRANSFER",
+  "amount": 12000,
+  "oldbalanceOrg": 15000,
+  "newbalanceOrig": 3000,
+  "oldbalanceDest": 500,
+  "newbalanceDest": 12500,
+  "isFlaggedFraud": 0
+}
